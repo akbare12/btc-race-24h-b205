@@ -8,10 +8,10 @@ Five layers. L1 measures realised volatility: vol60 is the RMS of the last 120 o
 
 ## Grade
 
-- Net PnL: TBD
-- Trades: TBD
-- Max drawdown: TBD
-- Rejected orders: TBD
+- Net PnL: +$7.329049 USDC
+- Trades: 4 (win rate 100%)
+- Max drawdown: 0.48%
+- Rejected orders: 0
 
 ## Parameters
 
